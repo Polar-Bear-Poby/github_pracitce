@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapp2.Myapp2ApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-02T07:12:27.158Z" hostname="DESKTOP-5DLQNSD" time="0.945">
+  <properties/>
+  <testcase name="contextLoads()" classname="com.example.myapp2.Myapp2ApplicationTests" time="0.945"/>
+  <system-out><![CDATA[16:12:23.663 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.myapp2.Myapp2ApplicationTests]: Myapp2ApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+16:12:23.818 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.myapp2.Myapp2Application for test class com.example.myapp2.Myapp2ApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.13)
+
+2026-04-02T16:12:24.437+09:00  INFO 35128 --- [myapp2] [    Test worker] c.example.myapp2.Myapp2ApplicationTests  : Starting Myapp2ApplicationTests using Java 21.0.10 with PID 35128 (started by kosa in C:\dev\spring_boot\myapp2)
+2026-04-02T16:12:24.441+09:00  INFO 35128 --- [myapp2] [    Test worker] c.example.myapp2.Myapp2ApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2026-04-02T16:12:27.129+09:00  INFO 35128 --- [myapp2] [    Test worker] c.example.myapp2.Myapp2ApplicationTests  : Started Myapp2ApplicationTests in 3.079 seconds (process running for 4.714)
+]]></system-out>
+  <system-err><![CDATA[Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\kosa\.gradle\caches\modules-2\files-2.1\net.bytebuddy\byte-buddy-agent\1.17.8\f09415827a71be7ed621c7bd02550678f28bc81c\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+]]></system-err>
+</testsuite>

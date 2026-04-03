@@ -1,0 +1,11 @@
+{
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-21",
+      "path": "C:/Users/kosa/.jdks/temurin-21.0.10",
+      "default": true
+    }
+  ],
+  "java.import.gradle.java.home": "C:/Users/kosa/.jdks/temurin-21.0.10",
+  "java.jdt.ls.java.home": "C:/Users/kosa/.jdks/temurin-21.0.10"
+}
